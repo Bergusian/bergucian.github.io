@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>张三 - 全栈开发者</title>
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- 引入外部 CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ===== 导航 ===== -->
+    <nav class="navbar" role="navigation" aria-label="主导航">
+        <div class="container">
+            <div class="logo">张<span>三</span></div>
+            <button class="nav-toggle" id="navToggle" aria-label="切换菜单">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">关于</a></li>
+                <li><a href="#experience">经历</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#education">教育</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== 首屏 ===== -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="badge"><i class="fas fa-code"></i> 全栈开发 · 3年经验</div>
+            <h1>张三</h1>
+            <div class="subtitle">高级全栈工程师</div>
+            <p>React &amp; Node.js 专家，主导过日均 10 万 PV 的电商平台开发，擅长复杂业务场景下的技术方案设计与性能优化。</p>
+            <div class="btn-group">
+                <a href="#projects" class="btn btn-primary">查看项目</a>
+                <a href="#contact" class="btn btn-outline">联系我</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 关于我 ===== -->
+    <section id="about" class="container">
+        <h2 class="section-title">关于我</h2>
+        <p class="section-sub">全栈开发者，3年Web开发经验，精通React与Node.js</p>
+        <div class="reveal">
+            <p>
+                我是一名热爱技术的全栈工程师，拥有计算机硕士学位（清华大学）。在字节跳动担任高级前端工程师期间，我主导了抖音商家后台的重构，将页面加载速度提升 40%，并通过组件库建设使团队重复代码量减少 70%。我善于在业务复杂度与技术优雅性之间找到平衡，乐于解决具有挑战性的性能与架构问题。
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== 专业经历 ===== -->
+    <section id="experience" style="background: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">专业经历</h2>
+            <p class="section-sub">持续迭代，追求卓越</p>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="header">
+                        <span class="title">高级前端工程师</span>
+                        <span class="company">字节跳动</span>
+                        <span class="period">2021.07 – 至今</span>
+                    </div>
+                    <ul>
+                        <li>负责抖音商家后台系统重构，通过代码分割、懒加载及缓存策略，将页面加载速度提升 <strong>40%</strong>，用户体验显著改善。</li>
+                        <li>主导 React 组件库建设，封装 30+ 通用业务组件，减少重复代码量 <strong>70%</strong>，团队研发效率提升 50%。</li>
+                        <li>参与微前端架构升级，支撑日均百万级请求的稳定运行。</li>
+                    </ul>
+                </div>
+                <!-- 可添加更多经历 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 技能 ===== -->
+    <section id="skills" class="container">
+        <h2 class="section-title">技能栈</h2>
+        <p class="section-sub">技术广度与深度并重</p>
+        <div class="skills-grid">
+            <div class="skill-category reveal">
+                <h3>前端</h3>
+                <div class="skill-tags">
+                    <span class="highlight">React</span>
+                    <span class="highlight">TypeScript</span>
+                    <span>Webpack</span>
+                    <span>Vue</span>
+                    <span>Tailwind</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <h3>后端 &amp; 运维</h3>
+                <div class="skill-tags">
+                    <span class="highlight">Node.js</span>
+                    <span>Express</span>
+                    <span>NestJS</span>
+                    <span>Docker</span>
+                    <span>Nginx</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <h3>数据库 &amp; 云</h3>
+                <div class="skill-tags">
+                    <span>MySQL</span>
+                    <span>MongoDB</span>
+                    <span>Redis</span>
+                    <span>阿里云</span>
+                    <span>AWS</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <h3>语言能力</h3>
+                <div class="skill-tags">
+                    <span>英语 (CET-6)</span>
+                    <span>日语 (N2)</span>
+                    <span>中文 (母语)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 项目展示 ===== -->
+    <section id="projects" style="background: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">项目展示</h2>
+            <p class="section-sub">从架构设计到落地交付</p>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <h3>电商中台系统</h3>
+                    <div class="role">技术负责人 · 2023.01 – 2023.12</div>
+                    <p>采用微前端架构（qiankun）整合 5 个独立子系统，实现商家、订单、库存等核心模块的统一管理，成功支撑 500+ 商家的日常供应链操作。</p>
+                    <div class="tech">
+                        <span>React</span><span>qiankun</span><span>Node.js</span><span>MySQL</span>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <h3>抖音商家后台重构</h3>
+                    <div class="role">核心开发者 · 2022.06 – 2022.12</div>
+                    <p>对原有后台进行彻底重构，采用 React 18 并发特性与 Suspense，结合 Service Worker 缓存，首屏加载时间从 3.2s 降至 1.9s。</p>
+                    <div class="tech">
+                        <span>React 18</span><span>Webpack 5</span><span>SWR</span>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <h3>个人技术博客</h3>
+                    <div class="role">全栈开发者 · 2022.10 – 至今</div>
+                    <p>基于 Next.js + Tailwind 构建的技术分享平台，支持 Markdown 渲染、SEO 优化，月活用户 2k+，收录 30+ 篇原创文章。</p>
+                    <div class="tech">
+                        <span>Next.js</span><span>Tailwind</span><span>Vercel</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 教育背景 ===== -->
+    <section id="education" class="container">
+        <h2 class="section-title">教育背景</h2>
+        <p class="section-sub">学术根基，持续学习</p>
+        <div class="edu-item reveal">
+            <div class="info">
+                <span class="school">清华大学</span>
+                <span class="major">计算机科学与技术 · 硕士</span>
+                <div class="courses">相关课程：数据结构、分布式系统、机器学习</div>
+            </div>
+            <span class="period">2018.09 – 2021.06</span>
+        </div>
+        <!-- 可添加本科 -->
+    </section>
+
+    <!-- ===== 联系方式 ===== -->
+    <section id="contact" style="background: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <p class="section-sub">欢迎交流合作</p>
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <h3><i class="fas fa-address-card" style="color:var(--accent);margin-right:0.5rem;"></i> 直接联系</h3>
+                    <p><i class="fas fa-phone-alt"></i> +86 123-4567-8901</p>
+                    <p><i class="fas fa-envelope"></i> zhangsan@email.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 北京市海淀区</p>
+                    <div class="contact-social">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="微博"><i class="fab fa-weibo"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm" onsubmit="event.preventDefault(); alert('感谢您的留言，我会尽快回复！');">
+                        <input type="text" placeholder="您的姓名" required />
+                        <input type="email" placeholder="邮箱地址" required />
+                        <textarea placeholder="留言内容……" required></textarea>
+                        <button type="submit" class="btn btn-primary">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 页脚 ===== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 张三 · 全栈开发者 &nbsp;|&nbsp; 用 <i class="fas fa-heart" style="color:#e74c3c;"></i> 打造</p>
+            <p style="margin-top:0.5rem;font-size:0.85rem;">
+                <a href="#home">回到顶部</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- 引入外部 JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
